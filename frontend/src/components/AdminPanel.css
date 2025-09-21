@@ -1,0 +1,209 @@
+.admin_panel_container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  margin: 16px auto;
+  width: 100%;
+  max-width: 95%;
+  min-height: calc(100vh - 150px);
+}
+
+.admin_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e1e5e9;
+}
+
+.admin_header h1 {
+  color: #333;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.logout_button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.logout_button:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+.stats_section {
+  margin-bottom: 32px;
+}
+
+.stat_card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.stat_card h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.stat_number {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.registrations_section {
+  margin-bottom: 32px;
+}
+
+.registrations_section h2 {
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.no_data {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  padding: 32px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.registrations_table_container {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.registrations_table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 14px;
+}
+
+.registrations_table th {
+  background: #f8f9fa;
+  color: #333;
+  font-weight: 600;
+  padding: 16px;
+  text-align: left;
+  border-bottom: 2px solid #e1e5e9;
+}
+
+.registrations_table td {
+  padding: 16px;
+  border-bottom: 1px solid #e1e5e9;
+  vertical-align: top;
+  color: #667eea;
+}
+
+.registrations_table tr:hover {
+  background: #f8f9fa;
+}
+
+.address_cell {
+  max-width: 200px;
+  word-wrap: break-word;
+}
+
+.inn_cell {
+  font-family: monospace;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.refresh_section {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.refresh_button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.refresh_button:hover {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+.loading {
+  text-align: center;
+  color: #666;
+  font-size: 18px;
+  padding: 32px;
+}
+
+.error_message {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 1400px) {
+  .admin_panel_container {
+    max-width: 1400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin_panel_container {
+    margin: 8px auto;
+    padding: 16px;
+    max-width: 98%;
+  }
+
+  .admin_header {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .admin_header h1 {
+    font-size: 24px;
+  }
+
+  .registrations_table {
+    font-size: 13px;
+  }
+
+  .registrations_table th,
+  .registrations_table td {
+    padding: 8px;
+  }
+
+  .address_cell {
+    max-width: 150px;
+  }
+}
